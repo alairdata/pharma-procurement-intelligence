@@ -8,8 +8,8 @@
   },
   "global_fund_pqr_kenya": {
     "status": "ok",
-    "changed": true,
-    "staging_changed": true,
+    "changed": false,
+    "staging_changed": false,
     "rows": 760,
     "hash": "4da94f997d28cf5b8c3a0a1d01130f65a5a0513464ff42668c4ebfb934fc7ed1"
   }
